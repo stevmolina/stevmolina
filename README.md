@@ -14,4 +14,4 @@ Forward deployed AI engineer at Resorsi. I sit with the people doing the slow wo
 - 6+ hackathon wins and podiums, including top 3 of 141 teams at Aleph.
 - Earlier work in smart contracts and on-chain systems: Solidity, Soroban, escrow and dispute resolution.
 
-Work and case studies: [stevmolina.com](https://stevmolina.com)
+Work and case studies: [stevemolina.com](https://stevemolina.com)
